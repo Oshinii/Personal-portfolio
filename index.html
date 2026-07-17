@@ -1,0 +1,561 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Oshini — Web developer portfolio. Projects, skills and contact.">
+  <title>Oshini Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#">Personal Portfolio</a>
+      <div class="header-actions">
+        <a class="resume" href="cv.html" target="_blank" rel="noopener noreferrer">Resume</a>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      </div>
+      <nav class="site-nav" id="siteNav" aria-label="Primary">
+        <ul>
+          <li><a href="#home">Who am I</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#achievements">Achievements</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#career">Career Aspirations</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-inner">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <h1>Hi, I’m <span class="accent">Oshini Imalka</span> <br>Web Developer & IT Project Manager</h1>
+            <p class="hero-meta">BSc Computer Science Undergraduate at SLIIT (SLIIT CITY UNI) | Aspiring IT Project Manager | Passionate about Leading Technology Projects & Delivering Quality Solutions</p>
+            <div class="hero-ctas">
+              <a class="cta" href="#projects">See my work</a>
+              <a class="cta ghost" href="#contact">Hire me</a>
+            </div>
+          </div>
+          <div class="hero-visual" aria-hidden="true">
+            <div class="avatar">
+              <img src="assets/self_img.jpeg" alt="Portrait of Oshini">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about container" id="who">
+      <h2>Who am I</h2>
+      <div class="about-grid">
+        <p>Hi, I'm Oshini Imalka, from Malabe, Colombo, Sri Lanka. I am a Computer Science undergraduate in SLIIT CITY UNI with a passion for technology, innovation, and project management. 
+          I believe that great solutions are built through creativity, collaboration, and continuous learning. My interests include software development, 
+          UI/UX design, and managing projects that create meaningful real-world impact. I enjoy solving problems, learning new technologies, 
+          and transforming ideas into practical, user-friendly solutions. Through my academic journey and professional experiences in customer service, marketing, 
+          and leadership, I have developed strong communication, teamwork, and organizational skills. I am always eager to take on new challenges, improve my technical 
+          and professional abilities, and contribute to innovative projects. My long-term goal is to become a skilled IT Project Manager, leading high-performing teams and 
+          delivering successful technology solutions that create value for businesses and users alike.</p>
+      </div>
+    </section>
+
+    <section class="skills container" id="skills">
+      <h2>Skills</h2>
+      <div class="skills-wrapper">
+        <div class="skill-category">
+          <h3>Technical Skills</h3>
+          <div class="skills-grid">
+            
+            <div class="skill-box reveal" aria-label="Microsoft Office: 5 out of 5">
+              <div class="skill-head">
+                <h3>Microsoft Office</h3>
+                <div class="stars" aria-hidden="true">
+                  <span class="star filled">★</span>
+                  <span class="star filled">★</span>
+                  <span class="star filled">★</span>
+                  <span class="star filled">★</span>
+                  <span class="star filled">★</span>
+                </div>
+              </div>
+              <p class="skill-desc">Proficient in Word, Excel, and PowerPoint for document creation and data analysis.</p>
+            </div>
+
+            <div class="skill-box reveal" aria-label="UI/UX Design: 4 out of 5">
+              <div class="skill-head">
+                <h3>UI/UX Design</h3>
+                <div class="stars" aria-hidden="true">
+                  <span class="star filled">★</span>
+                  <span class="star filled">★</span>
+                  <span class="star filled">★</span>
+                  <span class="star filled">★</span>
+                  <span class="star filled">★</span>
+                </div>
+              </div>
+              <p class="skill-desc">Experience in creating user-centered designs and wireframes.</p>
+            </div>
+
+            <div class="skill-box reveal" aria-label="Project Management: 5 out of 5">
+              <div class="skill-head">
+                <h3>Project Management</h3>
+                <div class="stars" aria-hidden="true">
+                  <span class="star filled">★</span>
+                  <span class="star filled">★</span>
+                  <span class="star filled">★</span>
+                  <span class="star filled">★</span>
+                  <span class="star filled">★</span>
+                </div>
+              </div>
+              <p class="skill-desc">Experience with Agile methodologies, Scrum, and project planning tools.</p>
+            </div>
+
+            <div class="skill-box reveal" aria-label="SDLC (Software Development Life Cycle): 4 out of 5">
+              <div class="skill-head">
+                <h3>SDLC (Software Development Life Cycle)</h3>
+                <div class="stars" aria-hidden="true">
+                  <span class="star filled">★</span>
+                  <span class="star filled">★</span>
+                  <span class="star filled">★</span>
+                  <span class="star filled">★</span>
+                  <span class="star">★</span>
+                </div>
+              </div>
+              <p class="skill-desc">Understanding of the software development process from planning to deployment.</p>
+            </div>
+
+            <div class="skill-box reveal" aria-label="HTML, CSS & JavaScript: 4 out of 5">
+              <div class="skill-head">
+                <h3>HTML, CSS & JavaScript</h3>
+                <div class="stars" aria-hidden="true">
+                  <span class="star filled">★</span>
+                  <span class="star filled">★</span>
+                  <span class="star filled">★</span>
+                  <span class="star filled">★</span>
+                  <span class="star">★</span>
+                </div>
+              </div>
+              <p class="skill-desc">Experience building responsive website using HTML, CSS, and JavaScript.</p>
+            </div>
+
+            <div class="skill-box reveal" aria-label="Database Management: 4 out of 5">
+              <div class="skill-head">
+                <h3>Database Management</h3>
+                <div class="stars" aria-hidden="true">
+                  <span class="star filled">★</span>
+                  <span class="star filled">★</span>
+                  <span class="star filled">★</span>
+                  <span class="star">★</span>
+                  <span class="star">★</span>
+                </div>
+              </div>
+              <p class="skill-desc">Knowledge of relational database, SQL, MYSQL and database design through academic projects.</p>
+            </div>
+
+          </div>
+        </div>
+
+
+        <div class="skill-category">
+          <h3>Soft Skills</h3>
+          <div class="skills-grid">
+            <div class="skill-box reveal" aria-label="Leadership: 5 out of 5">
+              <div class="skill-head">
+                <h3>Leadership</h3>
+                <div class="stars" aria-hidden="true">
+                  <span class="star filled">★</span>
+                  <span class="star filled">★</span>
+                  <span class="star filled">★</span>
+                  <span class="star filled">★</span>
+                  <span class="star filled">★</span>
+                </div>
+              </div>
+              <p class="skill-desc">Ability to lead teams, make decisions, and drive results in a fast-paced environment.</p>
+            </div>
+
+            <div class="skill-box reveal" aria-label="Team Collaboration: 5 out of 5">
+              <div class="skill-head">
+                <h3>Team Collaboration</h3>
+                <div class="stars" aria-hidden="true">
+                  <span class="star filled">★</span>
+                  <span class="star filled">★</span>
+                  <span class="star filled">★</span>
+                  <span class="star filled">★</span>
+                  <span class="star filled">★</span>
+                </div>
+              </div>
+              <p class="skill-desc">Strong ability to work effectively within a team, communicate ideas, and achieve common goals.</p>
+            </div>
+
+            <div class="skill-box reveal" aria-label="Time Management: 5 out of 5">
+              <div class="skill-head">
+                <h3>Time Management</h3>
+                <div class="stars" aria-hidden="true">
+                  <span class="star filled">★</span>
+                  <span class="star filled">★</span>
+                  <span class="star filled">★</span>
+                  <span class="star filled">★</span>
+                  <span class="star filled">★</span>
+                </div>
+              </div>
+              <p class="skill-desc">Effective at prioritizing tasks, managing deadlines, and optimizing productivity.</p>
+            </div>
+
+            <div class="skill-box reveal" aria-label="Problem Solving: 5 out of 5">
+              <div class="skill-head">
+                <h3>Problem Solving</h3>
+                <div class="stars" aria-hidden="true">
+                  <span class="star filled">★</span>
+                  <span class="star filled">★</span>
+                  <span class="star filled">★</span>
+                  <span class="star filled">★</span>
+                  <span class="star filled">★</span>
+                </div>
+              </div>
+              <p class="skill-desc">Strong analytical and critical thinking skills to identify and resolve complex problems.</p>
+            </div>
+
+            <div class="skill-box reveal" aria-label="Critical Thinking & Decision Making: 5 out of 5">
+              <div class="skill-head">
+                <h3>Critical Thinking & Decision Making</h3>
+                <div class="stars" aria-hidden="true">
+                  <span class="star filled">★</span>
+                  <span class="star filled">★</span>
+                  <span class="star filled">★</span>
+                  <span class="star filled">★</span>
+                  <span class="star filled">★</span>
+                </div>
+              </div>
+              <p class="skill-desc">Ability to analyze situations, evaluate options, and make sound decisions under pressure.</p>
+            </div>
+
+             <div class="skill-box reveal" aria-label="Organization Skills: 5 out of 5">
+              <div class="skill-head">
+                <h3>Organization Skills</h3>
+                <div class="stars" aria-hidden="true">
+                  <span class="star filled">★</span>
+                  <span class="star filled">★</span>
+                  <span class="star filled">★</span>
+                  <span class="star filled">★</span>
+                  <span class="star filled">★</span>
+                </div>
+              </div>
+              <p class="skill-desc">Strong organizational abilities to manage tasks, resources, and priorities effectively.</p>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="achievements container" id="achievements">
+      <h2>Achievements</h2>
+      <div class="achievement-grid">
+        <div class="achievement card reveal">
+          <h3>Workshop Participation</h3>
+          <p>Participated in the Pre-Conference Workshop on “Future in Quality Assurance” at ARCSCU 2025.</p>
+        </div>
+        <div class="achievement card reveal">
+          <h3>Community Member - Sis Student Society</h3>
+          <p>Active Community member who supports various socity activities.</p>
+        </div>
+        <div class="achievement card reveal">
+          <h3>Batch Representative - 2024 </h3>
+          <p>Represented the batch in various university events and activities.</p>
+        </div>
+        <div class="achievement card reveal">
+          <h3>Event Organizer</h3>
+          <p>Organized and managed the 2025 Halloween Celebration.</p>
+        </div>
+        <div class="achievement card reveal">
+          <h3>Project Management Skills in University of Moratuwa</h3>
+          <p>Acquired expertise in planning, executing, and monitoring projects to ensure successful delivery.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="experience container" id="experience">
+      <h2>Experience</h2>
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="timeline-date">2025</div>
+          <div class="timeline-body">
+            <h3>Sales Executive & Customer Service Officer </h3>
+            <h4>Selaaka Grid City (PVT) Ltd, Nawala. Sri Lanka.</h4>
+            <p> • Assisted customers with inquiries and sales. <br>
+                • Maintained customer records using Microsoft Excel. <br>
+                • Supported marketing activities and promotional campaigns. <br>
+                • Delivered excellent customer service. <br>
+                • Maintained customer information using Microsoft Excel.</p>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-date">2021 — 2023</div>
+          <div class="timeline-body">
+            <h3>Marketing Manager & Script Writer </h3>
+            <h4>SL Idea YouTube Channel </h4>
+            <p> • Created marketing campaigns. <br>
+                • Managed social media promotions. <br>
+                • Wrote scripts for YouTube videos.<br>
+                • Coordinated content production.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="edu-language container" id="education">
+      <div class="edu-language-grid">
+        <div class="education-panel reveal">
+          <h2>Education</h2>
+          <div class="timeline">
+            <div class="timeline-item reveal">
+              <div class="timeline-date">2023 — Present</div>
+              <div class="timeline-body">
+                <h3>Bachelor of Science with Honours in Computer Science</h3>
+                <p>SLLIT CITY UNI • Faculty of IT</p>
+              </div>
+            </div>
+
+            <div class="timeline-item reveal">
+              <div class="timeline-date">Present</div>
+              <div class="timeline-body">
+                <h3>Certificate in Project Management leading to CAPM Certification</h3>
+                <p>SLIIT</p>
+              </div>
+            </div>
+
+            <div class="timeline-item reveal">
+              <div class="timeline-date">Present</div>
+              <div class="timeline-body">
+                <h3>Certificate in Business Environment in Project Management</h3>
+                <p>University of Moratuwa • Faculty of Engineering</p>
+              </div>
+            </div>
+
+            <div class="timeline-item reveal">
+              <div class="timeline-date">2026</div>
+              <div class="timeline-body">
+                <h3>Certificate in Agile Project Management ICT Projects</h3>
+                <p>University of Moratuwa • Faculty of Engineering</p>
+              </div>
+            </div>
+
+            <div class="timeline-item reveal">
+              <div class="timeline-date">2025 - 2026</div>
+              <div class="timeline-body">
+                <h3>Certificate in Project Management</h3>
+                <p>University of Moratuwa • Faculty of Engineering</p>
+              </div>
+            </div>
+
+            <div class="timeline-item reveal">
+              <div class="timeline-date">2025 - 2026</div>
+              <div class="timeline-body">
+                <h3>Diploma in Human Resource Management (HRM)</h3>
+                <p>LPEC Campus</p>
+              </div>
+            </div>
+
+            <div class="timeline-item reveal">
+              <div class="timeline-date">2025</div>
+              <div class="timeline-body">
+                <h3>Diploma in English Language and Literacy</h3>
+                <p>Aquinas College • School of Education & English</p>
+              </div>
+            </div>
+
+            <div class="timeline-item reveal">
+              <div class="timeline-date">2021</div>
+              <div class="timeline-body">
+                <h3>G. C. E. (Advanced Level)</h3>
+                <p>Defence Services College, Colombo 02</p>
+              </div>
+            </div>
+
+            <div class="timeline-item reveal">
+              <div class="timeline-date">2018</div>
+              <div class="timeline-body">
+                <h3>G. C. E. (Ordinary Level)</h3>
+                <p>Defence Services College, Colombo 02</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="language-panel reveal" id="language">
+          <h2>Languages</h2>
+          <div class="skills-grid">
+            <div class="skill-box reveal" aria-label="Sinhala: 5 out of 5">
+              <div class="skill-head">
+                <h3>Sinhala</h3>
+                <div class="stars" aria-hidden="true">
+                  <span class="star filled">★</span>
+                  <span class="star filled">★</span>
+                  <span class="star filled">★</span>
+                  <span class="star filled">★</span>
+                  <span class="star filled">★</span>
+                </div>
+              </div>
+              <p class="skill-desc">Native proficiency in Sinhala for local collaboration.</p>
+            </div>
+
+            <div class="skill-box reveal" aria-label="English: 4 out of 5">
+              <div class="skill-head">
+                <h3>English</h3>
+                <div class="stars" aria-hidden="true">
+                  <span class="star filled">★</span>
+                  <span class="star filled">★</span>
+                  <span class="star filled">★</span>
+                  <span class="star filled">★</span>
+                  <span class="star">★</span>
+                </div>
+              </div>
+              <p class="skill-desc">Spoken and written English in professional communication.</p>
+            </div>
+
+            <div class="skill-box reveal" aria-label="Chinese (Basic): 3 out of 5">
+              <div class="skill-head">
+                <h3>Chinese (Basic)</h3>
+                <div class="stars" aria-hidden="true">
+                  <span class="star filled">★</span>
+                  <span class="star filled">★</span>
+                  <span class="star filled">★</span>
+                  <span class="star">★</span>
+                  <span class="star">★</span>
+                </div>
+              </div>
+              <p class="skill-desc">Basic conversational Chinese with reading </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects container" id="projects">
+      <h2> Projects</h2>
+      <div class="project-grid">
+
+        <article class="card reveal">
+          <div class="card-media">
+            <img src="assets/img 4.png" alt="TEA State Management System preview" style="width:100%;height:100%;object-fit:cover;display:block;">
+          </div>
+          <div class="card-body">
+            <h3>TEA State Management System</h3>
+            <p>A state management system for handling and persisting application state in a web environment.</p>
+            <p class="meta"> React • CSS • Node.js • Firebase • Git Hub</p>
+          </div>
+        </article>
+        
+        <article class="card reveal">
+          <div class="card-media">
+            <img src="assets/img 5.png" alt="Portfolio Website preview" style="width:100%;height:100%;object-fit:cover;display:block;">
+          </div>
+          <div class="card-body">
+            <h3>Module Portfolio Website</h3>
+            <p>A fully responsive, accessible portfolio which is containg the full study materials of my modules with detailed project showcases.</p>
+            <p class="meta">HTML • CSS • JavaScript</p>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-media">
+            <img src="assets/img 6.png" alt="VELLENTA Cosmatic Shop Web site preview" style="width:100%;height:100%;object-fit:cover;display:block;">
+          </div>
+          <div class="card-body">
+            <h3>VELLENTA Cosmatic Shop Web site</h3>
+            <p>A fully responsive, accessible e-commerce website for a cosmetic shop.</p>
+            <p class="meta">HTML • CSS • JavaScript • MySQL</p>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-media">
+            <img src="assets/img 7.png" alt="University Website Redesign preview" style="width:100%;height:100%;object-fit:cover;display:block;">
+          </div>
+          <div class="card-body">
+            <h3>University Website Redesign</h3>
+            <p>A complete redesign of the university's website to improve user experience and modernize the interface.</p>
+            <p class="meta">Figma • Balsamiq Wireframing</p>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-media">
+            <img src="assets/img 8.png" alt="Financial Habits Study preview" style="width:100%;height:100%;object-fit:cover;display:block;">
+          </div>
+          <div class="card-body">
+            <h3>A study of Financial Habits of University Students <br>(Survey and Research)</h3>
+            <p>A comprehensive study analyzing the financial behaviors and practices of university students.</p>
+            <p class="meta"> Google form • Google drive • RStudio </p>
+          </div>
+        </article>
+
+        
+        <article class="card reveal">
+          <div class="card-media">
+            <img src="assets/img 9.png" alt="Portfolio Report Writing preview" style="width:100%;height:100%;object-fit:cover;display:block;">
+          </div>
+          <div class="card-body">
+            <h3>Portfolio Report Writing for the Employed Skill Development Module</h3>
+            <p>A comprehensive report on the development and implementation of employed skills.</p>
+            <p class="meta"> Microsoft Word • Google Docs </p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+
+    <section class="career container" id="career">
+      <h2>Career Aspirations</h2>
+      <div class="career-grid">
+        <p>My career aspiration is to become a successful IT Project Manager, leading innovative technology projects that 
+          create meaningful value for businesses and users. I aim to combine my technical knowledge with strong leadership, 
+          communication, and problem-solving skills to manage teams, deliver successful projects, and drive continuous improvement. 
+          I am committed to expanding my expertise, embracing new challenges, and contributing to organizations that value innovation, collaboration, and excellence. 
+          Through continuous learning and professional growth, I hope to make a positive impact in the IT industry while building a rewarding and successful career.</p>
+
+        <img src="assets/img 10.jpg" alt="Career Aspirations" class="career-image reveal">
+        <p><a class="cta" href="#contact">Let's talk about opportunities</a></p>
+      </div>
+    </section>
+
+
+    <section class="contact container" id="contact">
+      <h2>Contact</h2>
+      <form id="contactForm">
+        <div class="form-row">
+          <label for="name">Name</label>
+          <input id="name" name="name" required>
+        </div>
+        <div class="form-row">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required>
+        </div>
+        <div class="form-row">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+        </div>
+        <button type="submit" class="cta">Send</button>
+        <p id="formStatus" class="form-note" aria-live="polite"></p>
+        <p class="form-note">Use your email to send messages for me.....!</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Oshini. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
